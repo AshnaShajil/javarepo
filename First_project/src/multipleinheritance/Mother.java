@@ -1,0 +1,8 @@
+package multipleinheritance;
+
+public class Mother {
+ void job()
+ {
+	 System.out.println("MOM IS A TEACHER");
+ }
+}
